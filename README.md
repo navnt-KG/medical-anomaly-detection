@@ -282,7 +282,7 @@ The results highlight the usefulness of combining statistical methods with machi
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/navnt-KG/medical-anomaly-detection.git
 cd medical-anomaly-detection
 ```
 
@@ -328,6 +328,6 @@ Run the notebook cells sequentially to reproduce the analysis.
 
 ---
 
-**Author:** Navaneeth
+**Author:** Navaneeth K G
 
 **Project:** Medical Dataset Analysis and Anomaly Detection Using Machine Learning
